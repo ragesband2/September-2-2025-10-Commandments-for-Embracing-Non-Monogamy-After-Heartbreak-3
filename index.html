@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Commandments for Ethical Non-Monogamy</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --text-color: #333;
+            --bg-color: #f9f9f9;
+            --glow-color: rgba(52, 152, 219, 0.5);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: var(--secondary-color);
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:hover {
+            background-color: #f5f5f5;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .command-number {
+            font-weight: bold;
+            color: var(--accent-color);
+            font-size: 1.2em;
+        }
+
+        .command-title {
+            font-weight: bold;
+            color: var(--primary-color);
+            font-size: 1.1em;
+        }
+
+        .quote {
+            font-style: italic;
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+        }
+
+        .action {
+            color: var(--text-color);
+            font-size: 0.95em;
+        }
+
+        .image-container {
+            display: none;
+            position: relative;
+            height: 200px;
+            overflow: hidden;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: filter 2s ease-in-out;
+        }
+
+        .color-changing {
+            animation: colorShift 2s infinite alternate;
+        }
+
+        @keyframes colorShift {
+            0% { filter: hue-rotate(0deg); }
+            25% { filter: hue-rotate(90deg); }
+            50% { filter: hue-rotate(180deg); }
+            75% { filter: hue-rotate(270deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+
+        .glowing {
+            box-shadow: 0 0 15px var(--glow-color), 0 0 25px var(--glow-color);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 0 15px var(--glow-color), 0 0 25px var(--glow-color); }
+            50% { box-shadow: 0 0 25px var(--glow-color), 0 0 35px var(--glow-color); }
+        }
+
+        .mindset-section {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .mindset-item {
+            margin-bottom: 15px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .mindset-item:before {
+            content: "✦";
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+        }
+
+        .final-thought {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #ecf0f1;
+            border-left: 4px solid var(--secondary-color);
+            border-radius: 5px;
+            font-style: italic;
+        }
+
+        .speech-indicator {
+            display: inline-block;
+            margin-left: 10px;
+            color: var(--secondary-color);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .speaking .speech-indicator {
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            table {
+                font-size: 0.9em;
+            }
+            
+            .image-container {
+                height: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>10 Commandments for Embracing Non-Monogamy After Heartbreak</h1>
+        <p class="subtitle">Focus: Healing, Autonomy, and Ethical Choices</p>
+
+        <table id="commandmentsTable">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Commandment</th>
+                    <th>Action</th>
+                    <th>Interactive Element</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Commandment 1 -->
+                <tr data-commandment="1">
+                    <td class="command-number">1</td>
+                    <td>
+                        <div class="command-title">Reject Monogamy, Not People</div>
+                        <div class="quote">"I release the pressure to 'settle' for one partner. My worth isn't defined by exclusivity."</div>
+                        <div class="action">→ Action: Let go of societal expectations. Choose relationships that align with your values, not fear of loneliness.</div>
+                    </td>
+                    <td></td>
+                    <td></td>
+                </tr>
+
+                <!-- Commandment 2 -->
+                <tr data-commandment="2">
+                    <td class="command-number">2</td>
+                    <td>
+                        <div class="command-title">Prioritize New Beginnings Over Resentment</div>
+                        <div class="quote">"Ex-partners who cling or sabotage deserve no space in my future. Focus on those who respect my journey."</div>
+                        <div class="action">→ Action: Cut ties with anyone blocking your growth. Surround yourself with people who celebrate your evolution.</div>
+                    </td>
+                    <td></td>
+                    <td></td>
+                </tr>
+
+                <!-- Commandment 3 -->
+                <tr data-commandment="3">
+                    <td class="command-number">3</td>
+                    <td>
+                        <div class="command-title">Burn Bridges with Toxicity, Not Memories</div>
+                        <div class="quote">"If an ex or third party causes drama, sever ties. My peace is non-negotiable."</div>
+                        <div class="action">→ Action: Delete contact, unfollow, and avoid triggers. Protect your mental health fiercely.</div>
+                    </td>
+                    <td></td>
+                    <td></td>
+                </tr>
+
+                <!-- Commandment 4 -->
+                <tr data-commandment="4">
+                    <td class="command-number">4</td>
+                    <td>
+                        <div class="command-title">Age Is a Number, Not a Deadline</div>
+                        <div class="quote">"Moving on isn't about age 30 or any number. It's about readiness to love authentically—whether solo or with many."</div>
+                        <div class="action">→ Action: Heal at your pace. Rushing replaces one pain with another.</div>
+                    </td>
+                    <td></td>
+                    <td></td>
+                </tr>
+
+                <!-- Commandment 5 -->
+                <tr data-commandment="5">
+                    <td class="command-number">5</td>
+                    <td>
+                        <div class="command-title">Reconciliation Only If Values Align</div>
+                        <div class="quote">"If an ex returns, ask: 'Do they embrace non-monogamy now?' If not, decline. My path isn't theirs to re-enter."</div>
+                        <div class="action">→ Action: Set a clear boundary: "I'm committed to ethical non-monogamy. If you can't accept that, we can't reconnect."</div>
+                    </td>
+                    <td></td>
+                    <td></td>
+                </tr>
+
+                <!-- Commandment 6 -->
+                <tr data-commandment="6">
+                    <td class="command-number">6</td>
+                    <td>
+                        <div class="command-title">Concubinage: Single & Safe First</div>
+                        <div class="quote">"As a single person, explore connections freely. If attached, honesty with all partners is non-negotiable—no secrets."</div>
+                        <div class="action">→ Action: Disclose your relationship style upfront. Avoid hidden arrangements that breed jealousy.</div>
+                    </td>
+                    <td></td>
+                    <td></td>
+                </tr>
+
+                <!-- Commandment 7 -->
+                <tr data-commandment="7">
+                    <td class="command-number">7</td>
+                    <td>
+                        <div class="command-title">Respect Mothers, But Defend Your Boundaries</div>
+                        <div class="quote">"My mother's opinion matters, but my life choices are mine. If she invalidates my needs, limit exposure."</div>
+                        <div class="action">→ Action: Say: "I hear you, Mom, but I'm building a life that feels true to me. I hope you can support that."</div>
+                    </td>
+                    <td></td>
+                    <td></td>
+                </tr>
+
+                <!-- Commandment 8 -->
+                <tr data-commandment="8">
+                    <td class="command-number">8</td>
+                    <td>
+                        <div class="command-title">Pregnancy = Autonomy, Not Control</div>
+                        <div class="quote">"If a partner gets pregnant, their body/choices are theirs. My role is respect, not coercion."</div>
+                        <div class="action">→ Action: Support their decision (parenting, adoption, abortion) without judgment. Your involvement is optional.</div>
+                    </td>
+                    <td></td>
+                    <td></td>
+                </tr>
+
+                <!-- Commandment 9 -->
+                <tr data-commandment="9">
+                    <td class="command-number">9</td>
+                    <td>
+                        <div class="command-title">Choose Brains Over Broken Hearts</div>
+                        <div class="quote">"Emotional decisions lead to more pain. Prioritize logic: 'Will this add value to my life long-term?'"</div>
+                        <div class="action">→ Action: Pause before acting. Ask: "Am I running from pain or building something new?"</div>
+                    </td>
+                    <td></td>
+                    <td></td>
+                </tr>
+
+                <!-- Commandment 10 -->
+                <tr data-commandment="10">
+                    <td class="command-number">10</td>
+                    <td>
+                        <div class="command-title">Non-Monogamy Is Freedom, Not Revenge</div>
+                        <div class="quote">"I choose polygamy/concubinage to love expansively—not to 'win' against exes. My joy isn't their loss."</div>
+                        <div class="action">→ Action: Date with intention: Seek partners who share your values. Avoid using others to heal past wounds.</div>
+                    </td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="mindset-section">
+            <h2>Key Mindset Shifts</h2>
+            <div class="mindset-item">
+                <strong>From Anger to Agency:</strong> Your rage is valid, but channel it into self-improvement, not destruction.
+            </div>
+            <div class="mindset-item">
+                <strong>Ethics Over Ego:</strong> Non-monogamy requires radical honesty. Lying to partners (or yourself) perpetuates harm.
+            </div>
+            <div class="mindset-item">
+                <strong>Healing Takes Time:</strong> Moving on isn't linear. Forgive yourself for setbacks. Progress > perfection.
+            </div>
+        </div>
+
+        <div class="final-thought">
+            💡 Final Thought: You're not "broken" for wanting multiple partners. You're human for craving connection. The goal isn't to replace pain with chaos—it's to build a life where YOU hold the power.<br><br>
+            If this resonates, consider therapy to unpack the roots of your anger. A professional can help you navigate these complex emotions safely. 🌱
+        </div>
+    </div>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+
+        // Commandment details including image sources and text-to-speech content
+        const commandmentsData = {
+            1: {
+                image: "https://picsum.photos/seed/nonmonogamy1/400/200.jpg",
+                textToSpeech: "Commandment One: Reject monogamy, not people. Release the pressure to settle for one partner. Your worth isn't defined by exclusivity."
+            },
+            2: {
+                image: "https://picsum.photos/seed/newbeginnings/400/200.jpg",
+                textToSpeech: "Commandment Two: Prioritize new beginnings over resentment. Ex-partners who cling or sabotage deserve no space in your future. Focus on those who respect your journey."
+            },
+            3: {
+                image: "https://picsum.photos/seed/burnbridges/400/200.jpg",
+                textToSpeech: "Commandment Three: Burn bridges with toxicity, not memories. If an ex or third party causes drama, sever ties. Your peace is non-negotiable."
+            },
+            4: {
+                image: "https://picsum.photos/seed/notdeadline/400/200.jpg",
+                textToSpeech: "Commandment Four: Age is a number, not a deadline. Moving on isn't about age thirty or any number. It's about readiness to love authentically—whether solo or with many."
+            },
+            5: {
+                image: "https://picsum.photos/seed/reconcilevalues/400/200.jpg",
+                textToSpeech: "Commandment Five: Reconciliation only if values align. If an ex returns, ask: Do they embrace non-monogamy now? If not, decline. Your path isn't theirs to re-enter."
+            },
+            6: {
+                image: "https://picsum.photos/seed/singlesafe/400/200.jpg",
+                textToSpeech: "Commandment Six: Concubinage: Single and safe first. As a single person, explore connections freely. If attached, honesty with all partners is non-negotiable—no secrets."
+            },
+            7: {
+                image: "https://picsum.photos/seed/motherboundaries/400/200.jpg",
+                textToSpeech: "Commandment Seven: Respect mothers, but defend your boundaries. Your mother's opinion matters, but your life choices are yours. If she invalidates your needs, limit exposure."
+            },
+            8: {
+                image: "https://picsum.photos/seed/pregnancyautonomy/400/200.jpg",
+                textToSpeech: "Commandment Eight: Pregnancy equals autonomy, not control. If a partner gets pregnant, their body and choices are theirs. Your role is respect, not coercion."
+            },
+            9: {
+                image: "https://picsum.photos/seed/brainshearts/400/200.jpg",
+                textToSpeech: "Commandment Nine: Choose brains over broken hearts. Emotional decisions lead to more pain. Prioritize logic: Will this add value to your life long-term?"
+            },
+            10: {
+                image: "https://picsum.photos/seed/freedomnotrevenge/400/200.jpg",
+                textToSpeech: "Commandment Ten: Non-monogamy is freedom, not revenge. Choose polygamy or concubinage to love expansively—not to win against exes. Your joy isn't their loss."
+            }
+        };
+
+        // Add click event listeners to table rows
+        document.querySelectorAll('#commandmentsTable tbody tr').forEach(row => {
+            row.addEventListener('click', function() {
+                const commandmentNumber = this.getAttribute('data-commandment');
+                const imageData = commandmentsData[commandmentNumber];
+                
+                // Create image container if it doesn't exist
+                let imageContainer = this.querySelector('.image-container');
+                if (!imageContainer) {
+                    imageContainer = document.createElement('div');
+                    imageContainer.className = 'image-container';
+                    
+                    const img = document.createElement('img');
+                    img.src = imageData.image;
+                    img.alt = `Commandment ${commandmentNumber} illustration`;
+                    
+                    imageContainer.appendChild(img);
+                    this.appendChild(imageContainer);
+                }
+                
+                // Toggle visibility and effects
+                if (imageContainer.style.display === 'none') {
+                    imageContainer.style.display = 'block';
+                    imageContainer.classList.add('color-changing', 'glowing');
+                    
+                    // Speak the commandment text
+                    speakText(imageData.textToSpeech);
+                    
+                    // Remove effects after 2 seconds
+                    setTimeout(() => {
+                        imageContainer.classList.remove('color-changing', 'glowing');
+                    }, 2000);
+                } else {
+                    imageContainer.style.display = 'none';
+                }
+            });
+        });
+
+        // Function to speak text
+        function speakText(text) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.rate = 0.9; // Slightly slower for better understanding
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            // Add speech indicator
+            const row = document.querySelector(`[data-commandment="${utterance.text.match(/\d+/)}"]`);
+            if (row) {
+                row.classList.add('speaking');
+                utterance.onend = () => {
+                    row.classList.remove('speaking');
+                };
+            }
+            
+            synth.speak(utterance);
+        }
+
+        // Handle page load - preload images
+        window.addEventListener('load', function() {
+            Object.values(commandmentsData).forEach(data => {
+                const img = new Image();
+                img.src = data.image;
+            });
+        });
+    </script>
+</body>
+</html>
